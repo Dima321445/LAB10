@@ -1,0 +1,6 @@
+__pycache__/
+db_data/
+*.pyc
+.env
+.vscode/
+.idea/
